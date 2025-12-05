@@ -13,7 +13,7 @@ class TentangKamiPage extends StatelessWidget {
           children: [
             // HEADER IMAGE
             Image.asset(
-              "assets/tentang_bus.png",
+              "assets/beranda (3).png",
               height: 260,
               width: double.infinity,
               fit: BoxFit.cover,
@@ -110,9 +110,9 @@ class TentangKamiPage extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 children: [
-                  _awardItem("assets/award1.png", "Penghargaan 2020"),
-                  _awardItem("assets/award2.png", "Penghargaan 2021"),
-                  _awardItem("assets/award3.png", "Penghargaan 2022"),
+                  _awardItem("assets/piala1q.png", "Penghargaan 2020"),
+                  _awardItem("assets/piala1q.png", "Penghargaan 2021"),
+                  _awardItem("assets/piala1q.png", "Penghargaan 2022"),
                 ],
               ),
             ),

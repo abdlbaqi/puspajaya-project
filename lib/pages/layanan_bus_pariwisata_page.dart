@@ -28,7 +28,7 @@ class LayananBusPariwisataPage extends StatelessWidget {
                   child: Align(
                     alignment: Alignment.bottomCenter,
                     child: Image.asset(
-                      "assets/images/bus_pariwisata.png",
+                      "assets/buspuspa.png",
                       width: MediaQuery.of(context).size.width * 0.9,
                     ),
                   ),

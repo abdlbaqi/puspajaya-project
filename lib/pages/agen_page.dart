@@ -21,7 +21,7 @@ class AgenPage extends StatelessWidget {
                   // Background Image
                   Positioned.fill(
                     child: Image.asset(
-                      "assets/bg_bus_prambanan.jpg",
+                      "assets/buspuspa.png",
                       fit: BoxFit.cover,
                     ),
                   ),

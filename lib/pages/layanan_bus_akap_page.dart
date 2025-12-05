@@ -30,7 +30,7 @@ class LayananBusAKAPPage extends StatelessWidget {
                   child: Align(
                     alignment: Alignment.bottomCenter,
                     child: Image.asset(
-                      "assets/images/bus_akap.png",
+                      "assets/buspuspa.png",
                       width: MediaQuery.of(context).size.width * 0.9,
                     ),
                   ),
