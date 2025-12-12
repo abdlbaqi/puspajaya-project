@@ -22,16 +22,13 @@ class PanduanPage extends StatelessWidget {
                 children: [
                   Positioned.fill(
                     child: Image.asset(
-                      "assets/header_bus.jpg",
+                      "assets/beranda (3).png",
                       fit: BoxFit.cover,
                     ),
                   ),
-
                   Positioned.fill(
                     child: Container(color: Colors.black.withOpacity(0.3)),
                   ),
-
-                  // MAIN CONTENT TEXT
                   Positioned(
                     left: 20,
                     bottom: 40,
@@ -79,52 +76,33 @@ class PanduanPage extends StatelessWidget {
             child: buildGuideCard(
               title: "Pemesanan Tiket Melalui Website",
               steps: [
-                buildStep(
-                  "Buka Website",
-                  [
-                    "Masuk melalui menu pemesanan tiket Puspa Jaya di www.puspajaya.id."
-                  ],
-                ),
-                buildStep(
-                  "Cari Tiket",
-                  [
-                    "Isi data perjalanan:",
-                    "1. Kota asal",
-                    "2. Kota tujuan",
-                    "3. Tanggal perjalanan",
-                    "4. Jumlah kursi",
-                  ],
-                ),
-                buildStep(
-                  "Pilih Tiket",
-                  [
-                    "Pilih tiket keberangkatan dan klik bagian jadwal sesuai yang Anda inginkan."
-                  ],
-                ),
-                buildStep(
-                  "Isi Data",
-                  [
-                    "Mengisi nama dan jenis kelamin sesuai dengan kartu identitas (KTP/SIM/KK).",
-                    "Mengisi nomor HP yang aktif.",
-                    "Mengisi email yang aktif untuk pengiriman e-ticket."
-                  ],
-                ),
-                buildStep(
-                  "Cek Status Pemesanan",
-                  [
-                    "Sebelum melakukan pembayaran, pastikan status pemesanan sesuai dengan jadwal keberangkatan."
-                  ],
-                ),
-                buildStep(
-                  "Metode Pembayaran",
-                  ["Lakukan pembayaran sesuai metode yang ditampilkan."],
-                ),
-                buildStep(
-                  "Tiket dikirim ke Email",
-                  [
-                    "Setelah pembayaran terkonfirmasi, e-ticket akan dikirimkan ke alamat email."
-                  ],
-                ),
+                buildStep("Buka Website", [
+                  "Masuk melalui menu pemesanan tiket Puspa Jaya di www.puspajaya.id."
+                ]),
+                buildStep("Cari Tiket", [
+                  "Isi data perjalanan:",
+                  "1. Kota asal",
+                  "2. Kota tujuan",
+                  "3. Tanggal perjalanan",
+                  "4. Jumlah kursi",
+                ]),
+                buildStep("Pilih Tiket", [
+                  "Pilih tiket keberangkatan dan klik bagian jadwal sesuai yang Anda inginkan."
+                ]),
+                buildStep("Isi Data", [
+                  "Mengisi nama dan jenis kelamin sesuai identitas.",
+                  "Mengisi nomor HP aktif.",
+                  "Mengisi email aktif untuk menerima e-ticket.",
+                ]),
+                buildStep("Cek Status Pemesanan", [
+                  "Pastikan data pemesanan sesuai sebelum pembayaran."
+                ]),
+                buildStep("Metode Pembayaran", [
+                  "Lakukan pembayaran sesuai metode yang tersedia."
+                ]),
+                buildStep("Tiket dikirim ke Email", [
+                  "Setelah pembayaran terkonfirmasi, e-ticket akan dikirim melalui email."
+                ]),
               ],
             ),
           ),
@@ -136,30 +114,13 @@ class PanduanPage extends StatelessWidget {
             child: buildGuideCard(
               title: "Pemesanan Tiket Melalui WhatsApp",
               steps: [
+                buildStep("Lihat Daftar Agen", []),
+                buildStep("Cari Kontak Agen", []),
+                buildStep("Hubungi Agen Sesuai Jam Operasional", []),
+                buildStep("Isi Data Reservasi", []),
+                buildStep("Pilih Metode Pembayaran", []),
                 buildStep(
-                  "Penumpang dapat melihat daftar agen dibagian “Agen Perwakilan”.",
-                  [],
-                ),
-                buildStep(
-                  "Cari kontak agen yang ingin anda pilih sebagai titik keberangkatan.",
-                  [],
-                ),
-                buildStep(
-                  "Hubungi agen perwakilan tersebut sesuai dengan jam operasional yang sudah tertera.",
-                  [],
-                ),
-                buildStep(
-                  "Isi data reservasi yang telah disediakan oleh agen perwakilan tersebut.",
-                  [],
-                ),
-                buildStep(
-                  "Pilih metode pembayaran.",
-                  [],
-                ),
-                buildStep(
-                  "Setelah pembayaran terkonfirmasi, agen akan mengirimkan e-ticket atau foto berupa tiket fisik.",
-                  [],
-                ),
+                    "Setelah Pembayaran, Tiket Akan Dikirimkan Agen", []),
               ],
             ),
           ),
@@ -171,17 +132,19 @@ class PanduanPage extends StatelessWidget {
             child: buildGuideCard(
               title: "Pemesanan Tiket Langsung ke Agen Perwakilan",
               steps: [
-                buildStep(
-                  "Datang langsung ke Agen Perwakilan",
-                  [
-                    "Pemesanan tiket bus juga dapat dilakukan secara offline dengan datang ke lokasi agen perwakilan terdekat."
-                  ],
-                ),
+                buildStep("Datang ke Agen Perwakilan", [
+                  "Pemesanan tiket dapat dilakukan secara offline di agen terdekat."
+                ]),
               ],
             ),
           ),
 
-          const SizedBox(height: 30),
+          // ===========================================================
+          // SPASI (DULUNYA ERROR)
+          // ===========================================================
+          SliverToBoxAdapter(
+            child: const SizedBox(height: 30),
+          ),
 
           // ===========================================================
           // PEMESANAN PARIWISATA
@@ -227,7 +190,7 @@ class PanduanPage extends StatelessWidget {
   }
 
   // ===========================================================
-  // WIDGET CARD PANDUAN
+  // WIDGET CARD
   // ===========================================================
   Widget buildGuideCard({
     required String title,
@@ -241,10 +204,7 @@ class PanduanPage extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: Colors.green, width: 1.3),
         boxShadow: const [
-          BoxShadow(
-            blurRadius: 8,
-            color: Colors.black12,
-          )
+          BoxShadow(blurRadius: 8, color: Colors.black12),
         ],
       ),
       child: Column(
@@ -253,9 +213,7 @@ class PanduanPage extends StatelessWidget {
           Text(
             title,
             style: const TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.w600,
-            ),
+                fontSize: 18, fontWeight: FontWeight.w600),
           ),
           const SizedBox(height: 12),
           ...steps,
@@ -265,7 +223,7 @@ class PanduanPage extends StatelessWidget {
   }
 
   // ===========================================================
-  // WIDGET STEP PANDUAN
+  // WIDGET STEP
   // ===========================================================
   Widget buildStep(String title, List<String> sublines) {
     return Padding(
@@ -273,7 +231,6 @@ class PanduanPage extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // BULATAN NOMOR
           Container(
             width: 28,
             height: 28,
@@ -284,14 +241,12 @@ class PanduanPage extends StatelessWidget {
             child: const Center(
               child: Text(
                 "1",
-                style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
+                style: TextStyle(
+                    color: Colors.white, fontWeight: FontWeight.bold),
               ),
             ),
           ),
-
           const SizedBox(width: 12),
-
-          // TEKS LANGKAH
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -299,9 +254,7 @@ class PanduanPage extends StatelessWidget {
                 Text(
                   title,
                   style: const TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.bold,
-                  ),
+                      fontSize: 15, fontWeight: FontWeight.bold),
                 ),
                 if (sublines.isNotEmpty) const SizedBox(height: 4),
                 ...sublines.map(
@@ -309,7 +262,8 @@ class PanduanPage extends StatelessWidget {
                     padding: const EdgeInsets.only(top: 2),
                     child: Text(
                       e,
-                      style: const TextStyle(fontSize: 14, height: 1.3),
+                      style:
+                          const TextStyle(fontSize: 14, height: 1.3),
                     ),
                   ),
                 ),
