@@ -1,1 +1,40 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"loginflutter-d0527","appId":"1:999965060134:android:5cfd26703dd5631c060ae7","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"loginflutter-d0527","configurations":{"android":"1:999965060134:android:5cfd26703dd5631c060ae7","ios":"1:999965060134:ios:f6c0ef62949a402c060ae7","web":"1:999965060134:web:96f346cd8ded7b8b060ae7"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "loginflutter-d0527",
+          "appId": "1:999965060134:android:5cfd26703dd5631c060ae7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "loginflutter-d0527",
+          "configurations": {
+            "android": "1:999965060134:android:5cfd26703dd5631c060ae7",
+            "ios": "1:999965060134:ios:f6c0ef62949a402c060ae7",
+            "web": "1:999965060134:web:96f346cd8ded7b8b060ae7"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_wilayah_indonesia/flutter_wilayah_indonesia.dart';
+import 'package:flutter_wilayah_indonesia/models/kabupaten_model.dart';
+import 'package:flutter_wilayah_indonesia/models/provinsi_model.dart';
+import 'package:flutter_wilayah_indonesia/services/wilayah_service.dart';
 
 class WilayahDropdown extends StatefulWidget {
   final void Function(Provinsi?) onProvinsiChanged;
